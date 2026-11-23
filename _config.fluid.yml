@@ -757,8 +757,8 @@ post:
     enable: true
     # 指定的插件，需要同时设置对应插件的必要参数
     # The specified plugin needs to set the necessary parameters at the same time
-    # Options: utterances | disqus | gitalk | valine | waline | changyan | livere | remark42 | twikoo | cusdis | giscus | discuss
-    type: utterances
+    # Options: utterances | disqus | gitalk | valine | waline | changyan | livere | remark42 | twikoo | cusdis | giscus | discuss | mei | mei
+    type: mei
 
 
 #---------------------------
@@ -768,6 +768,15 @@ post:
 # 开启评论需要先设置上方 `post: comments: enable: true`，然后根据 `type` 设置下方对应的评论插件参数
 # Enable comments need to be set `post: comments: enable: true`, then set the corresponding comment plugin parameters below according to `type`
 #---------------------------
+
+# Mei Comments
+# 自托管的评论系统（GitHub 登录 + utterances 迁移），样式跟随 Fluid 主题
+# Self-hosted comments (GitHub login + utterances migration), styled for Fluid
+# See: comments/README.md
+mei_comments:
+  # Go 评论服务地址，末尾不要加斜杠
+  # Base URL of the Go comment service, without a trailing slash
+  server: https://comments.mmeiblog.cn
 
 # Utterances
 # 基于 GitHub Issues
@@ -1136,8 +1145,8 @@ links:
     enable: true
     # 指定的插件，需要同时设置对应插件的必要参数
     # The specified plugin needs to set the necessary parameters at the same time
-    # Options: utterances | disqus | gitalk | valine | waline | changyan | livere | remark42 | twikoo | cusdis | giscus | discuss
-    type: utterances
+    # Options: utterances | disqus | gitalk | valine | waline | changyan | livere | remark42 | twikoo | cusdis | giscus | discuss | mei
+    type: mei
 
 
 #---------------------------

@@ -1,0 +1,13 @@
+<% const mc = theme.mei_comments || {}; %>
+<% if (mc.server) { %>
+  <!-- Mei Comments: widget assets are served by the Go comment service -->
+  <div id="mei-comments" class="mei-comments"
+       data-server="<%= mc.server %>"
+       data-path="<%= url_for(page.path) %>"
+       data-title="<%= page.title %>"></div>
+  <link rel="stylesheet" href="<%= mc.server %>/embed.css">
+  <script defer src="<%= mc.server %>/embed.js"></script>
+  <noscript>请启用 JavaScript 以查看评论。</noscript>
+<% } else { %>
+  <p class="note note-warning">评论服务尚未配置，请在主题配置中设置 <code>mei_comments.server</code>。</p>
+<% } %>
